@@ -1,25 +1,30 @@
-import logo from './logo.svg';
 import './App.css';
+import React from 'react'
+import Navbar from './components/Navbar';
+import News from './components/News';
+import { BrowserRouter, Routes, Route } from 'react-router';
 
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+const App = ()=> {
+  const pageSize = 6
+  const apiKey = process.env.REACT_APP_NEWS_API
+    return (
+      <BrowserRouter>
+        <>
+          <Navbar />
+          <div className='container my-3'>
+            <Routes>
+              <Route exact path='/' element={<News apiKey={apiKey} country='us' key='general' category='general' pageSize={pageSize} />} />
+              <Route exact path='/business' element={<News apiKey={apiKey} country='us' key='business' category='business' pageSize={pageSize} />} />
+              <Route exact path='/entertainment' element={<News apiKey={apiKey} country='us' key='entertainment' category='entertainment' pageSize={pageSize} />} />
+              <Route exact path='/health' element={<News apiKey={apiKey} country='us' key='health' category='health' pageSize={pageSize} />} />
+              <Route exact path='/science' element={<News apiKey={apiKey} country='us' key='science' category='science' pageSize={pageSize} />} />
+              <Route exact path='/sports' element={<News apiKey={apiKey} country='us' key='sports' category='sports' pageSize={pageSize} />} />
+              <Route exact path='/technology' element={<News apiKey={apiKey} country='us' key='technology' category='technology' pageSize={pageSize} />} />
+            </Routes>
+          </div>
+        </>
+      </BrowserRouter>
+    )
 }
 
 export default App;
