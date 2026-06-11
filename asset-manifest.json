@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/Shinigami-news-/static/css/main.dc4d6ff2.css",
+    "main.js": "/Shinigami-news-/static/js/main.05de9ee6.js",
+    "static/js/453.49c13d3b.chunk.js": "/Shinigami-news-/static/js/453.49c13d3b.chunk.js",
+    "static/media/load.gif": "/Shinigami-news-/static/media/load.20439b46a8b583073445.gif",
+    "index.html": "/Shinigami-news-/index.html",
+    "main.dc4d6ff2.css.map": "/Shinigami-news-/static/css/main.dc4d6ff2.css.map",
+    "main.05de9ee6.js.map": "/Shinigami-news-/static/js/main.05de9ee6.js.map",
+    "453.49c13d3b.chunk.js.map": "/Shinigami-news-/static/js/453.49c13d3b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dc4d6ff2.css",
+    "static/js/main.05de9ee6.js"
+  ]
+}
